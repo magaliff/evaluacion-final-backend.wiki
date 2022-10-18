@@ -13,15 +13,15 @@ A partir de la siguiente arquitectura de microservicios, te pedimos implementar 
  *  genre
  * urlStream
 
-** serie-service**
+**serie-service**
 El microservicio gestiona las operaciones sobre las series. Cada serie tiene como atributos:
 * id
 * name
 * genre
 * seasons
    * id
-   *seasonNumber
-   *chapters
+   * seasonNumber
+   * chapters
      id
      name
      number
@@ -33,23 +33,21 @@ microservicios deben ser invocados cada vez que se carga una nueva película o s
 debe persistir la información que proporcionan ambos microservicios en una base de datos
 no relacional de MongoDB con la siguiente estructura:
 
-** genre**
-  _movies_
+genre
+  movies
   id
   name
   genre
   urlStream
 
-  _series_
+  series
   id
   name
   genre
   seasons
-
-    id
-    seasonNumber
-   _chapters_
-
+   id
+   seasonNumber
+   chapters
     id
     name
     number
