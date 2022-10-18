@@ -58,12 +58,12 @@ no relacional de MongoDB con la siguiente estructura:
 Crear proyecto y configurar Zipkin server para recibir los mensajes de los
 microservicios. Agregar Zipkin UI para visualizar las trazas.
 
-Configurar Zipkin en cada microservicio.
+* Configurar Zipkin en cada microservicio.
 
-Visualizar las comunicaciones entre los microservicios desde la interfaz que nos da
+* Visualizar las comunicaciones entre los microservicios desde la interfaz que nos da
 Zipkin UI.
 
-Deployment: todos los microservicios deberán deployarse en dockers.
+* Deployment: todos los microservicios deberán deployarse en dockers.
 
 **Resiliencia - Resilence4J**
 
@@ -72,19 +72,19 @@ consideres que será más utilizado) y adaptarlo para que el mismo sea tolerante
 
 Para lo anterior deberás:
 
-○ Definir esquema de resiliencia. Por ejemplo: doble redundancia, retry and
+* Definir esquema de resiliencia. Por ejemplo: doble redundancia, retry and
 fallback, balanceo de carga, tiempos de warm up, reglas de circuito.
 
-○ Modificar el código de tu proyecto —aplicando alguna de las tres tecnologías
+* Modificar el código de tu proyecto —aplicando alguna de las tres tecnologías
 mencionadas— para que dentro del servicio seleccionado se aplique el
 esquema definido.
 
-Como mínimo, el servicio deberá contar con:
-○ Doble redundancia.
+_Como mínimo, el servicio deberá contar con:_
+1. Doble redundancia.
 
-○ Reglas del circuito (se puede crear un servicio que devuelva activo/inactivo en
+2. Reglas del circuito (se puede crear un servicio que devuelva activo/inactivo en
 función de la memoria disponible, uso del procesador, exceptions).
 
-○ Descripción de la solución de redundancia, justificación (un comentario en el
+3. Descripción de la solución de redundancia, justificación (un comentario en el
 código)
 
