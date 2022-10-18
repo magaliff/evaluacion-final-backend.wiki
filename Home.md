@@ -36,21 +36,21 @@ no relacional de MongoDB con la siguiente estructura:
 
 * genre
 * movies
- * id
- * name
- * genre
- * urlStream
+  * id
+  * name
+  * genre
+  * urlStream
 
 * series
- * id
- * name
- * genre
- * seasons
+  * id
+  * name
+  * genre
+  * seasons
   * id
   * seasonNumber
   * chapters
-   * id
-   * name
-   * number
-   * urlStream
+    * id
+    * name
+    * number
+    * urlStream
 
