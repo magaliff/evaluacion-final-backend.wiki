@@ -22,10 +22,10 @@ El microservicio gestiona las operaciones sobre las series. Cada serie tiene com
    * id
    * seasonNumber
    * chapters
-     id
-     name
-     number
-     urlStream
+     * id
+*      name
+*      number
+*      urlStream
 
 **catalog-service**
 El microservicio tiene como objetivo invocar a los microservicios Movies y Series. Estos
@@ -33,23 +33,23 @@ microservicios deben ser invocados cada vez que se carga una nueva película o s
 debe persistir la información que proporcionan ambos microservicios en una base de datos
 no relacional de MongoDB con la siguiente estructura:
 
-genre
-  movies
-  id
-  name
-  genre
-  urlStream
+* genre
+*   movies
+*   id
+*   name
+*   genre
+*   urlStream
 
-  series
-  id
-  name
-  genre
-  seasons
-   id
-   seasonNumber
-   chapters
-    id
-    name
-    number
-    urlStream
+*   series
+*   id
+*   name
+*   genre
+*   seasons
+*    id
+*    seasonNumber
+*    chapters
+*     id
+*     name
+*     number
+*     urlStream
 
